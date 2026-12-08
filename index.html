@@ -826,11 +826,8 @@
       document.getElementById('nom').focus();
       return;
     }
-    // URL du nouveau déploiement Apps Script (nouveau Sheet pour cette session, voir README)
-    var ENDPOINT = 'REMPLACER_PAR_URL_APPS_SCRIPT';
-    fetch(ENDPOINT, {
+    fetch('https://script.google.com/macros/s/AKfycbxklb8CR_sZmfzdiwEw3hyzJsJuWliPhnvoOn5fWbKk-3kOCHzUcUBI3c2NI1_bS_Mo/exec', {
       method: 'POST',
-      mode: 'no-cors',
       body: new FormData(this)
     });
     document.getElementById('success').style.display = 'block';
